@@ -173,6 +173,20 @@ details label{display:block;font-size:14.5px;color:var(--ink2);margin-bottom:4px
 .tabs button{flex:1;background:none;border:0;border-top:3px solid transparent;padding:14px 2px 15px;font:600 16px var(--cond);color:var(--ink2);cursor:pointer}
 .tabs button[aria-current]{color:var(--ink);border-top-color:var(--hk)}
 @media (min-width:600px){h1{font-size:34px}.hero{font-size:64px}}
+/* Alignment guards: equal columns, fields of one height, long words wrap, nothing sits on top of text */
+.two,.pick{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+input:not([type=checkbox]):not([type=radio]),select{height:44px;min-width:0}
+input[type=date]{-webkit-appearance:none;appearance:none;text-align:left}
+input[type=date]::-webkit-date-and-time-value{text-align:left}
+.pick label{min-width:0}
+.pick span{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.checks label span,.it label span{flex:1;min-width:0}
+.checks b,.checks small,.it h3,.it p,.it small,.ent div b,.ent div small,.pl-t b,.pl-b p,.pl-b dd,.slot,.cat span,.rows span,.notes li,.watch li{overflow-wrap:anywhere}
+.cat div>span{min-width:0}
+.cat div>b,.rows b,.dayh span:last-child{flex:none;white-space:nowrap}
+.checks li:has(>.x)>label{padding-right:84px}
+.acts>.btn{flex:1 1 auto;text-align:center}
+@media (max-width:359px){.two input[type=date]{padding:9px 6px 9px 8px}}
 </style>
 </head>
 <body>
