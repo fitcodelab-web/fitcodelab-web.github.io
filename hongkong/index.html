@@ -11,6 +11,8 @@
 <meta property="og:title" content="Hong Kong + Macau trip board">
 <meta property="og:description" content="Day plan, places, to-do list, buy list and spend tracker.">
 <link rel="manifest" href="manifest.webmanifest">
+<script>/* Home screen apps. Android and Chrome keep one storage for the browser and the installed app, so they get a manifest with a fixed start address. iPhone keeps the default manifest: its home screen app starts at the address it was added from, trip code included. */
+(function(){var u=navigator.userAgent;if(/Android/.test(u)||(/Chrom(e|ium)\//.test(u)&&!/iP(hone|ad|od)/.test(u))){var l=document.querySelector('link[rel=manifest]');if(l)l.href='app.webmanifest'}})();</script>
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icon-180.png">
 <meta name="apple-mobile-web-app-title" content="HK + Macau">
